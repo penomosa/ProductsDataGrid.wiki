@@ -1,1 +1,0 @@
-Describe UI for DataGrip
